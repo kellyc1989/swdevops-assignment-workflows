@@ -1,0 +1,9 @@
+{
+  "name": "swdevops-assignment-example",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests implemented yet\"",
+    "build": "echo \"Build step placeholder\""
+  }
+}
